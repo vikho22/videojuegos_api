@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  nombre: MyString
+  desarrollador: MyString
+  precio: 1.5
+  valoracion: 1
+  favorito: false
+
+two:
+  nombre: MyString
+  desarrollador: MyString
+  precio: 1.5
+  valoracion: 1
+  favorito: false

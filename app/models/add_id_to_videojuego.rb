@@ -1,0 +1,2 @@
+class AddIdToVideojuego < ApplicationRecord
+end
